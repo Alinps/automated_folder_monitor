@@ -1,0 +1,33 @@
+{
+    "categories": {
+        "Documents": [
+            ".pdf",
+            ".docx",
+            ".txt",
+            ".doc"
+        ],
+        "Spreadsheets": [
+            ".xlsx",
+            ".csv",
+            ".xls"
+        ],
+        "Images": [
+            ".jpg",
+            ".jpeg",
+            ".png",
+            ".gif"
+        ],
+        "Videos": [
+            ".mp4",
+            ".mkv",
+            ".avi"
+        ],
+        "Audio": [
+            ".mp3",
+            ".wav"
+        ],
+        "Python": [
+            ".py"
+        ]
+    }
+}
